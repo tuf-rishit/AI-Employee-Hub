@@ -1,0 +1,31 @@
+kind = "slides"
+previewPath = "/worksphere-pitch/"
+title = "WorkSphere Investor Pitch"
+version = "1.0.0"
+id = "artifacts/worksphere-pitch"
+router = "path"
+
+[[integratedSkills]]
+name = "slides"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/worksphere-pitch/" ]
+localPort = 21449
+
+[services.development]
+run = "pnpm --filter @workspace/worksphere-pitch run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/worksphere-pitch", "run", "build" ]
+publicDir = "artifacts/worksphere-pitch/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21449"
+BASE_PATH = "/worksphere-pitch/"
