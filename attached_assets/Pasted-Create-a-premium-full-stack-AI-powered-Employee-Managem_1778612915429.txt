@@ -1,0 +1,275 @@
+Create a premium full-stack AI-powered Employee Management Platform called “WorkSphere” designed for modern companies to manage employees, leaves, productivity, workflows, and task tracking.
+
+The application should feel like a next-generation SaaS product used by innovative startups and enterprise companies. The UI/UX must be visually stunning, highly interactive, responsive, and production-ready.
+
+────────────────────────
+CORE OBJECTIVE
+────────────────────────
+
+Build a centralized employee management ecosystem where companies can:
+
+* Track employee tasks
+* Manage leaves and attendance
+* Monitor productivity
+* View analytics dashboards
+* Handle workflows
+* Improve team collaboration
+* Automate HR operations
+
+The platform should support:
+
+* Admin
+* HR Manager
+* Team Lead
+* Employee roles
+
+────────────────────────
+DESIGN REQUIREMENTS
+────────────────────────
+
+Create 3 completely different premium UI design directions inside the application:
+
+1. Glassmorphic Design
+
+* Transparent glass cards
+* Neon glow effects
+* Blurred dashboard panels
+* Floating UI elements
+* Futuristic SaaS aesthetics
+* Smooth animations and transitions
+
+2. Professional Enterprise Design
+
+* Clean corporate dashboard
+* Structured layouts
+* Minimal and elegant UI
+* Enterprise-grade data visualization
+* Modern admin panel aesthetic
+* Productivity-focused experience
+
+3. Funky Creative Design
+
+* Bold gradients and colors
+* Playful animations
+* Gamified experience
+* Interactive widgets
+* Dynamic layouts
+* Creative agency style aesthetics
+
+Allow switching between themes dynamically.
+
+────────────────────────
+TECH STACK
+────────────────────────
+
+Frontend:
+
+* React.js
+* Tailwind CSS
+* Framer Motion
+* Shadcn UI
+* Recharts
+
+Backend:
+
+* Node.js
+* Express.js
+
+Database:
+
+* MongoDB
+
+Authentication:
+
+* JWT Authentication
+* Role-Based Access Control
+
+Deployment:
+
+* Vercel (Frontend)
+* Render (Backend)
+
+────────────────────────
+CORE FEATURES
+────────────────────────
+
+Dashboard:
+
+* Employee overview
+* Active employees
+* Employees on leave
+* Attendance statistics
+* Productivity score
+* Pending tasks
+* Completed tasks
+* Ongoing projects
+* Performance charts
+* Weekly analytics
+
+Employee Management:
+
+* Add/Edit/Delete employees
+* Employee profiles
+* Department assignment
+* Role management
+* Employee status tracking
+* Employee activity logs
+
+Task Management:
+
+* Create tasks
+* Assign tasks
+* Task priority levels
+* Due dates
+* Drag-and-drop Kanban board
+* Task completion tracking
+* Pending / Ongoing / Completed task sections
+* Team collaboration comments
+
+Leave Management:
+
+* Leave request system
+* Leave approval workflow
+* Sick leave / Casual leave / Paid leave tracking
+* Leave balance monitoring
+* Holiday calendar
+* Manager approvals
+
+Attendance System:
+
+* Clock in/out system
+* Attendance logs
+* Monthly attendance reports
+* Work-hour analytics
+
+Analytics & Reports:
+
+* Employee productivity analytics
+* Department-wise performance
+* Task completion trends
+* Attendance heatmaps
+* Leave trends
+* Export reports to PDF/Excel
+
+Notifications:
+
+* Real-time notifications
+* Task reminders
+* Leave approval notifications
+* Deadline alerts
+* Email notifications
+
+────────────────────────
+ADVANCED AI FEATURES
+────────────────────────
+
+Implement intelligent AI-powered features:
+
+* AI productivity insights
+* Burnout prediction system
+* Smart task prioritization
+* AI-generated weekly summaries
+* Employee engagement analysis
+* Intelligent workload balancing
+* Performance forecasting
+
+Example:
+“John’s productivity has decreased by 18% this week. Recommend reducing workload.”
+
+────────────────────────
+PREMIUM UI/UX DETAILS
+────────────────────────
+
+* Fully responsive design
+* Smooth page transitions
+* Skeleton loading animations
+* Floating action buttons
+* Advanced hover effects
+* Interactive charts
+* Animated dashboard widgets
+* Glassmorphism overlays
+* Premium typography
+* Dark/Light mode
+* Mobile-first responsiveness
+
+────────────────────────
+SPECIAL CREATIVE ELEMENTS
+────────────────────────
+
+Glassmorphic Version:
+
+* Aurora gradient backgrounds
+* Glow borders
+* Animated blurred blobs
+* Floating translucent cards
+
+Professional Version:
+
+* Clean grid systems
+* Corporate dashboards
+* Structured enterprise tables
+* Minimal UI patterns
+
+Funky Version:
+
+* Achievement badges
+* Gamification system
+* XP points for tasks
+* Leaderboards
+* Confetti animations
+* Animated mascots
+
+────────────────────────
+DATABASE COLLECTIONS
+────────────────────────
+
+Users
+
+* name
+* email
+* password
+* role
+* department
+* profileImage
+
+Tasks
+
+* title
+* description
+* assignedTo
+* priority
+* dueDate
+* status
+
+Leaves
+
+* employeeId
+* leaveType
+* startDate
+* endDate
+* approvalStatus
+
+Attendance
+
+* employeeId
+* clockIn
+* clockOut
+* totalHours
+
+────────────────────────
+OUTPUT REQUIREMENTS
+────────────────────────
+
+Generate:
+
+* Production-ready code
+* Modern scalable folder structure
+* Reusable React components
+* Clean API architecture
+* Optimized database models
+* Beautiful responsive UI
+* Fully functional dashboards
+* Elegant animations
+* Professional SaaS-grade design system
+
+The final result should look like a premium startup unicorn product that could genuinely be used by modern companies and showcased in high-level software engineering portfolios.
